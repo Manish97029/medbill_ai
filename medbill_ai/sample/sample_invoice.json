@@ -1,0 +1,8 @@
+{"party":"K CARE DRUG HOUSE","supplier":"KAMAL MEDICO PVT. LTD.","invoice_no":"S-/221727","date":"02/10/2026",
+"medicines":[
+{"name":"ATCHOL 10 TAB","hsn":"30049099","pack":"15 S","tabs_per_strip":15,"batch":"SPE260654","expiry":"04/28","mrp":44.13,"rate":33.62,"qty":2,"free":0,"cgst":2.5,"sgst":2.5,"disc":0},
+{"name":"GLIMIPREX MF 1/500 TAB","hsn":"30049099","pack":"10 S","tabs_per_strip":10,"batch":"SPE260761","expiry":"04/28","mrp":122.00,"rate":92.95,"qty":4,"free":0,"cgst":2.5,"sgst":2.5,"disc":0},
+{"name":"ZITEN TABLET (DPCO)","hsn":"30043190","pack":"15 S","tabs_per_strip":15,"batch":"18260243","expiry":"02/28","mrp":177.66,"rate":135.36,"qty":2,"free":0,"cgst":2.5,"sgst":2.5,"disc":0},
+{"name":"ROSULESS 10 TAB","hsn":"30049099","pack":"15 S","tabs_per_strip":15,"batch":"02260518","expiry":"05/29","mrp":108.42,"rate":82.61,"qty":2,"free":0,"cgst":2.5,"sgst":2.5,"disc":0},
+{"name":"CORTEL 40 TAB","hsn":"30049099","pack":"15 S","tabs_per_strip":15,"batch":"02260322","expiry":"03/28","mrp":67.64,"rate":51.54,"qty":2,"free":0,"cgst":2.5,"sgst":2.5,"disc":0},
+{"name":"XYZAL NASAL SPRAY","hsn":"30049099","pack":"30 ML","tabs_per_strip":1,"batch":"NND03814A","expiry":"10/27","mrp":588.28,"rate":448.22,"qty":1,"free":0,"cgst":2.5,"sgst":2.5,"disc":0}]}

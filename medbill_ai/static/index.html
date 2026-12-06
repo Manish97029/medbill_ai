@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Medicine Billing</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:14px;background:#f5f7fa}
+.card{background:#fff;padding:14px;border-radius:12px;margin-bottom:12px;box-shadow:0 1px 4px #0002}
+input,button{padding:9px;margin:4px 0;border:1px solid #ccc;border-radius:8px;font-size:15px;box-sizing:border-box}
+button{background:#0a7d5a;color:#fff;border:0;cursor:pointer;width:100%}button.sec{background:#555}button.del{background:#c0392b;width:auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px}.g label{font-size:11px;color:#555}.g input{width:100%}
+img{max-width:100%;max-height:260px;border-radius:8px}.hidden{display:none}.ln{background:#eef8f4;padding:6px;border-radius:6px;font-size:13px;margin:4px 0}
+td{padding:3px 0}td:last-child{text-align:right;font-weight:600}#status{color:#0a7d5a}.row{display:flex;gap:8px}
+</style></head><body>
+<h2>💊 AI Medicine Billing</h2>
+<div class="card">
+  <input type="file" id="photo" accept="image/*" style="width:100%">
+  <img id="preview" class="hidden">
+  <div class="row"><button id="rotate" class="sec">↻ Rotate</button><button id="sample" class="sec">Load sample invoice</button></div>
+  <button id="read">🤖 Submit Photo (AI Read)</button><div id="status"></div>
+</div>
+<div class="card hidden" id="form">
+  <div class="g"><div><label>Party / Customer</label><input id="party"></div><div><label>Supplier</label><input id="supplier"></div>
+  <div><label>Invoice No</label><input id="invoice_no"></div><div><label>Date</label><input id="date"></div></div>
+  <div id="items"></div>
+  <button id="add" class="sec">+ Add Medicine</button>
+  <table style="width:100%;margin-top:10px">
+    <tr><td>Gross</td><td id="t_gross"></td></tr><tr><td>Discount</td><td id="t_disc"></td></tr>
+    <tr><td>Taxable value</td><td id="t_taxable"></td></tr><tr><td>CGST</td><td id="t_cgst_amt"></td></tr>
+    <tr><td>SGST</td><td id="t_sgst_amt"></td></tr><tr><td>Round off</td><td id="t_round_off"></td></tr>
+    <tr><td><b>Grand Total</b></td><td id="t_grand"></td></tr><tr><td>Total MRP value</td><td id="t_mrp_value"></td></tr>
+  </table>
+  <button id="pdf">⬇ Download PDF</button><button id="xlsx" class="sec">⬇ Download Excel</button>
+</div>
+<script src="/static/app.js"></script>
