@@ -2,3 +2,4 @@ flask
 anthropic
 openpyxl
 reportlab
+gunicorn
